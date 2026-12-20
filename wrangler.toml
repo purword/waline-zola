@@ -1,0 +1,9 @@
+name = "waline-zola"
+main = "index.js"
+compatibility_date = "2026-09-30"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "waline"
+database_id = "74c23f1b-157e-421f-8d9c-95d6018d34e2"
+migrations_dir = "node_modules/@waline/worker/migrations"
